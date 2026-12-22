@@ -6,7 +6,7 @@
 		[(#INCLURE{fond=inclure/listes_liens_pas,pas,tri,cols=#ENV{grid,3},self=#SELF})]
 	</div>
 	<ul class="liste-items grid-[(#ENV{grid,3})]-small-[(#ENV{grid_small,2})] has-gutter-[(#ENV{grid_gutter,l})]">
-		<BOUCLE_articles(FAVORIS){id_auteur} {!par maj} {pagination #ENV{pas,#ENV{grid,3}|mult{3}}}>
+		<BOUCLE_articles(FAVORIS){id_auteur} {!par date_ajout} {pagination #ENV{pas,#ENV{grid,3}|mult{3}}}>
 		<li class="item">
 			[(#INCLURE{fond=inclure/resume/article-vignette,id_article=#ID_OBJET,env})]
 			[(#SESSION{id_auteur}|=={#ENV{id_auteur}}|oui)
