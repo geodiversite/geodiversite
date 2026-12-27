@@ -11,7 +11,7 @@
 <B_doc>
 <div class="liste documents documents_portfolio">
 <ul class="liste-items">
-<BOUCLE_doc(DOCUMENTS){id_article}{mode=document}{vu=non}>
+<BOUCLE_doc(DOCUMENTS){id_article}{vu=non}>
 <li class="item #EXPOSE">
 	<a href="[(#SELF|parametre_url{id_document,#ID_DOCUMENT}|ancre_url{document_previsu})]" type="#MIME_TYPE"
 				 rel="documents_portfolio[-a(#ID_ARTICLE)][-r(#ID_RUBRIQUE)]" class="ajax">
