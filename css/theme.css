@@ -249,7 +249,6 @@ body a.spip-admin-boutons:hover { color: var(--color); background: #fff; }
 .page_article .cartouche { margin: 10px 0 20px; }
 
 .cartouche { margin-bottom: 0; }
-.cartouche .h1 { display: none; }
 .cartouche .info-publi { overflow: hidden; }
 .cartouche .info-publi .info-date,
 .cartouche .info-publi .info-auteur { display: inline; }

@@ -62,7 +62,8 @@ hr.clear {
   clear: both;
 }
 /* Not visible */
-.offscreen {
+.offscreen,
+.cartouche .h1 {
   position: absolute;
   width: 1px;
   height: 1px;
